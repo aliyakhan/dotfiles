@@ -1,0 +1,90 @@
+[user]
+  name = Aliya Khanam
+  email = khan.aliya1@gmail.com
+	signingkey = ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCu9DPyz69zFBxYFySsnS32i7Kug4Yg3d7gafE9bO1Sgt7ncahChYeCAUlXfzz+sltDlSjNCnVANnkgq00H3X5yf/RlJvRaNiK8nERi79UnndE4g9RbUlV3TG8RE4qftgaJc4j7VP1fsRY8baXMXv9SCBFH2Ee7ickS4PnciKSqMp11KcrxkUGIYxrswn4Pe9jAwN6Qc+PBlACVCnMvMJP4Z+zV61Iiqf9eDQJdCJyM9R2Je4VHJ3SQSKOvgEfpeNBRe92D+1fIE17V2dOZ43Q1DHEzFfjF4/eb6aD1HFHyBwfIcdEUbtFnM/jvr0HePCAFSTgV/gGhI4N3n52dbWe8mr+tun/SCuhnRGlVG7JwtNg7dn+bTWYQM9i/Eb/kqWX+irR/ftejO5lh/njJ3dch4b52e26BvlWVRWZbogDB1CxVJZVix2QGDONBFt3RKqw5CHsd5e41slW9Mlw5dSxJGykj5lUSw9cZCjDvrZ5XNOn9Lm8bVG3NEOn+sDbp+RIuczB6SF5s3RwQYHsd6nalXrl1rPiMJ5nSy6JrJLfxz1rb7D1IlkIzmqHZpw0ct2XjyDk6m1DmGcXvoT8domCJyPqsq3nzjLkTbdXBZI0Khoo7rdk98l43SNivpnUoz4iVtROSGSKy5IyF6zb4FB6qppn2HUM1NeL/evQm743DnQ==
+
+[commit]
+  gpgsign = true
+
+[core]
+  fileMode = true
+  pager = delta
+  autocrlf = true
+  commitGraph = true
+  excludesfile = /Users/aliyakhanam/.gitignore
+
+[color]
+  branch = auto
+  diff = auto
+  interactive = auto
+  status = auto
+  ui = auto
+
+[pager]
+  diff = delta
+  blame = delta
+  grep = delta
+  log = delta
+  reflog = delta
+  show = delta
+
+[interactive]
+  diffFilter = delta --color-only
+
+[help]
+  autocorrect = 1
+
+[gpg]
+  format = ssh
+
+[gpg "ssh"]
+  program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+
+[github]
+  user = aliyakhanam
+
+[remote "origin"]
+  prune = true
+
+[delta]
+  features = side-by-side line-numbers decorations
+  side-by-side = true
+  navigate = true
+
+[delta "decorations"]
+  commit-decoration-style = bold yellow box ul
+  file-style = bold yellow ul
+  file-decoration-style = none
+  hunk-header-decoration-style = cyan box ul
+
+[delta "line-numbers"]
+  line-numbers-left-style = cyan
+  line-numbers-right-style = cyan
+  line-numbers-minus-style = 124
+  line-numbers-plus-style = 28
+
+[alias]
+  a   = add
+  co  = checkout
+  cob = checkout -b
+  d   = diff
+  ds  = diff --staged
+  pu  = push
+  puh = push origin HEAD
+  puhf = push origin HEAD --force-with-lease
+  pl  = pull
+  s   = status
+  rv  = remote -v
+  rhh = reset --hard HEAD
+  lp  = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+  bl  = branch -l
+  br  = branch -r
+  log = log --show-signature
+  cfd = clean -fd
+  cf = clean -f
+  ignore = update-index --assume-unchanged
+  fa = fetch --all
+  fo = fetch origin
+  sl = stash list
+  sp = stash pop
+  sc = stash clear
